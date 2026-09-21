@@ -22,15 +22,31 @@
 
 ## 🧑‍💻 Sobre mim
 
-🎓 Me chamo José Otávio Ribeiro Baggio, sou estudante de Ciência da Computação na Universidade Franciscana(UFN) e natural do Rio Grande do Sul, Brasil. Apaixonado por tecnologia, programação e resolução de problemas, estou sempre buscando aprender novas ferramentas e transformar ideias em projetos reais.
+🎓 Me chamo José Otávio Ribeiro Baggio, sou estudante de Ciência da Computação na Universidade Franciscana (UFN), estou no 6º semestre, com formatura prevista para o fim de 2027, e natural do Rio Grande do Sul, Brasil. Apaixonado por tecnologia, programação e resolução de problemas, estou sempre buscando aprender novas ferramentas e transformar ideias em projetos reais.
 
-💻 Tenho experiência acadêmica com Java, Python, C#, C++, SQL e desenvolvimento orientado a objetos, além de interesse em áreas como Engenharia de Software, Estruturas de Dados, Backend e Desenvolvimento Mobile.
+🏛️ Sou desenvolvedor voluntário no Laboratório de Práticas (LAPINF) da UFN desde 2025/2, onde entregamos sistemas para a comunidade. Além de programar, acompanho o piloto de um sistema em produção, conversando com os clientes, coletando feedback e prestando suporte.
 
-🏛️ Atualmente faço parte do Laboratório de Práticas da faculdade, participando do desenvolvimento de projetos colaborativos, aplicação prática de tecnologias e aprendizado contínuo em equipe.
-
-🚀 Atualmente explorando Flutter, Streamlit, APIs, automações e tecnologias modernas, sempre buscando evoluir como desenvolvedor e profissional.
+💻 Tenho experiência acadêmica e prática com Java, Python, C#, C++, Dart e SQL e desenvolvimento orientado a objetos, além de interesse em Engenharia de Software, Estruturas de Dados, Backend, Banco de Dados e Desenvolvimento Mobile.
 
 
+🚀 Atualmente explorando Streamlit, PyCaret, Docker, automações e tecnologias modernas, sempre buscando evoluir como desenvolvedor e profissional.
+
+---
+
+## 📂 Projetos
+
+- 🏥 **[SAGES](https://sages.lapinf.ufn.edu.br)** — Sistema de Agendamento para Gestão de Ensino e Saúde, no ar em fase piloto, para agendar estágios em unidades de saúde. Atuo na modelagem, nos relatórios em PDF (WeasyPrint) e no suporte aos usuários. `Python` `Django`
+- 🩺 **[SOMDIABETES](https://somdiabetes.lapinf.ufn.edu.br)** — Sistema web para registro de refeições, medicamentos, atividades físicas, glicemia e insulina de pacientes diabéticos. Participei da fase final do projeto. `Python` `Django`
+- 🏛️ **[Sistema do Acervo do Museu Treze de Maio](https://github.com/Guiziin227/TrezeDeMaioSpring)** — Projeto de extensão para gerenciar o acervo bibliográfico do museu, com controle de acesso por perfis e auditoria das alterações. Origem do artigo apresentado no SIRC 2026. `Java` `Spring Boot` `Spring Security` `MySQL`
+- 📱 **Idicto** — App de apoio e sobriedade, desenvolvido em parceria com estudantes de Psicologia da UFN, com arquitetura inspirada em MVVM, autenticação e notificações agendadas. `Flutter` `Dart` `Provider` `Firebase`
+- 📊 **[Python-Automation](https://github.com/OtavioBaggio/Python-Automation)** — Scripts que importam, limpam e visualizam dados de planilhas e arquivos CSV, gerando gráficos automaticamente. `Python` `pandas` `numpy` `matplotlib`
+
+---
+
+## 📝 Publicações e eventos
+
+- **Artigo no SIRC 2026:** "Desenvolvimento de um sistema web para o gerenciamento do acervo bibliográfico do Museu Treze de Maio"
+- **Membro da comissão organizadora** do SIRC 2026
 
 ---
 
@@ -42,6 +58,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -54,6 +71,7 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 </div>
 
@@ -62,6 +80,15 @@
 
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+
+</div>
+
+### 📊 Dados & Análise
+<div>
+
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 
 </div>
 
@@ -93,34 +120,3 @@
 
 </div>
 
----
-
-## 🏆 Troféus
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=OtavioBaggio&theme=onedark&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 📈 Atividade
-
-<div align="center">
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=OtavioBaggio&bg_color=0f0c29&color=a78bfa&line=7c3aed&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=fadeIn" />
-
-*"The Grid. A digital frontier."* — Kevin Flynn
-
-![Profile Views](https://komarev.com/ghpvc/?username=OtavioBaggio&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS)
-
-</div>
